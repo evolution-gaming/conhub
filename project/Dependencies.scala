@@ -8,7 +8,7 @@ object Dependencies {
   val `akka-serialization` = "com.evolutiongaming" %% "akka-serialization" % "1.1.0"
   val `scala-tools` = "com.evolutiongaming" %% "scala-tools" % "3.0.6"
   val scalatest = "org.scalatest" %% "scalatest" % "3.2.20"
-  val `scala-logging` = "com.typesafe.scala-logging" %% "scala-logging" % "3.9.6"
+  val `scala-logging` = "com.typesafe.scala-logging" %% "scala-logging" % "4.0.0"
   val `scodec-bits` = "org.scodec" %% "scodec-bits" % "1.2.5"
   val `scodec-core1` = "org.scodec" %% "scodec-core" % "1.11.11"
   val `scodec-core2` = "org.scodec" %% "scodec-core" % "2.3.3"
